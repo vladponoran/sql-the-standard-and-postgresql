@@ -1,0 +1,11 @@
+# Files that the examples and exercises of the book write into this folder.
+ct-*.csv
+load-test.csv
+prices.csv
+no-email.csv
+lost-payments.csv
+june-rentals.jsonl
+tools.jsonl
+harbor.dump
+# Contains the password hashes of the server.
+roles.sql

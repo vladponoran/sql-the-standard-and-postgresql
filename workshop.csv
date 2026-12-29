@@ -1,0 +1,15 @@
+job_no,tool,technician,hours,part_no,part,fits,supplier,phone,quantity,price
+1,HR-01-002,Tom Baker,0.50,,,,,,,
+2,HR-02-002,Marek Zielinski,2.50,DB-78,Drum belt,2,Rapid Parts,555-0141,1,36.50
+2,HR-02-002,Marek Zielinski,2.50,DS-12,Dust seal,"2, 10, 15",Dockside Supply,555-0152,2,6.00
+3,HR-05-001,Tom Baker,1.75,SC-20,Starter cord,"5, 6, 16",Rapid Parts,555-0141,1,9.50
+3,HR-05-001,Tom Baker,1.75,SP-07,Spark plug,"5, 6, 16",Dockside Supply,555-0152,1,6.50
+4,HR-02-001,Tom Baker,0.50,GR-01,Grease,"2, 5, 6",Dockside Supply,555-0152,1,5.00
+5,HR-06-001,Marek Zielinski,1.00,,,,,,,
+6,HR-02-002,Marek Zielinski,3.50,BR-03,Bearing,"2, 10",Rapid Parts,555-0149,2,17.00
+6,HR-02-002,Marek Zielinski,3.50,DB-78,Drum belt,2,Rapid Parts,555-0149,1,38.00
+7,HR-14-001,Tom Baker,0.50,TB-14,Trimmer blade,14,Greenway Tools,555-0170,1,14.75
+8,HR-12-001,Marek Zielinski,1.00,,,,,,,
+9,HR-03-001,Tom Baker,0.75,HO-08,Hose,"3, 15",Rapid Parts,555-0149,1,24.90
+9,HR-03-001,Tom Baker,0.75,SR-02,Seal ring,"3, 4, 15",Dockside Supply,555-0152,2,2.50
+10,HR-05-001,Tom Baker,0.50,GR-01,Grease tube,"2, 5, 6",Dockside Supply,555-0152,1,5.00
